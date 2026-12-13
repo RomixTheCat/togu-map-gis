@@ -16,3 +16,6 @@
 # QGIS temporary files
 *.qgs.lock
 *.qgz.lock
+
+# Generated GeoJSON
+/build/

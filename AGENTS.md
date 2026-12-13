@@ -29,6 +29,12 @@ gdalinfo raster/floor1.tif
 ogrinfo -ro -so togu.gpkg building
 ```
 
+## Build GeoJSON
+
+Run `just build` from the GIS repository root.
+Verify that `build/` contains one GeoJSON file per layer with matching
+feature counts, IDs, attributes, and EPSG:3857 coordinates.
+
 ## Maintain GeoPackage columns
 
 See [README.md](README.md) for the schema. Update its Russian documentation

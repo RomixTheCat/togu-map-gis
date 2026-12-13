@@ -1,0 +1,27 @@
+name: Build GeoJSON
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: extractions/setup-just@v3
+      - name: Install GDAL
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends gdal-bin
+      - name: Build GeoJSON and door connections
+        run: just build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: togu-geojson
+          path: build/
+          if-no-files-found: error
