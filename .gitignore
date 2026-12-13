@@ -1,0 +1,18 @@
+# QGIS backups
+*.qgs~
+*.qgz~
+*.qgs.bak
+*.qgz.bak
+
+# SQLite temporary files
+*.gpkg-journal
+*.gpkg-wal
+*.gpkg-shm
+
+# GDAL raster cache
+*.tif.aux.xml
+*.tif.ovr
+
+# QGIS temporary files
+*.qgs.lock
+*.qgz.lock

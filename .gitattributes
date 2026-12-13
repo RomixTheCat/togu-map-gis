@@ -1,0 +1,14 @@
+# QGIS projects
+*.qgz binary
+*.qgs text eol=lf
+
+# GeoPackage
+*.gpkg binary
+
+# GeoTIFF
+*.tif binary
+
+# QGIS styles and metadata
+*.qml text eol=lf
+*.sld text eol=lf
+*.xml text eol=lf
