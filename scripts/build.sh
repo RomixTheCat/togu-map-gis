@@ -20,4 +20,6 @@ json.dump(rows, sys.stdout, indent=2)
 print()
 ' > "$tmp/doors_connections.json"
 
+python3 scripts/navigation.py "$tmp"
+
 mv "$tmp"/*.geojson "$tmp/doors_connections.json" build/

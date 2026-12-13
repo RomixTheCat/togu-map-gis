@@ -100,3 +100,43 @@ const rooms = await response.json();
 от границы полигона. Касания только концом линии не учитываются.
 Контур здания (`building`) исключён. Если у двери нет смежных полигонов,
 записей для неё не будет.
+
+### Navigation graph
+
+Use Python 3.10+ with GDAL Python bindings (`python3-gdal` on Ubuntu).
+Run `just build` to generate the graph or `just check` to rebuild and validate it.
+
+- `waypoints.geojson` contains points in EPSG:3857. For a room, route to
+  a door whose `room_ids` contains the room feature ID. Prefer reachable
+  doors with `corridor: true`, then minimise route cost. Shared doors list
+  both rooms. Rooms without doors have no destination. Each door retains
+  its `door_id`. Stairs and corridors have reference points identified by
+  `object_type` and `object_id`. Every point has a `floor`.
+- Room paths only connect doors that would otherwise be disconnected on
+  that floor. A room with one door has no interior path. Multiple doors
+  onto the same corridor remain separate destinations without a shortcut
+  through the room.
+- `paths.geojson` contains undirected LineStrings. Connect the waypoint
+  feature IDs in `from` and `to` in both directions. IDs are local to a build.
+  On each floor, straight runs follow the map axes. A 45-degree diagonal
+  replaces each right-angle bend, with up to 1.25 m trimmed from each arm.
+  Corridor junctions retain straight routes and offer diagonal turns in
+  both directions. Door approaches stay perpendicular to axis-aligned walls.
+  Segments stay inside the polygon with a 1 mm boundary tolerance. A polygon without doors has no door links.
+- On a landing, follow the branch to a corridor exit. A room with its own
+  door on that landing can be reached directly. Each door ends its branch,
+  so reaching a corridor never requires passing through a room door.
+- Stair links join matching non-null `stair_id` values on consecutive floors.
+  Use `floor` and `to_floor` to switch floors instead of drawing these links
+  as horizontal walking segments.
+
+Run Dijkstra's algorithm with the edge property `cost`. Horizontal travel
+costs one unit per metre. Each endpoint at a door without a corridor adds
+10 units, so crossing that door adds 20 units. This favours corridor access
+while retaining routes through adjoining rooms. Each floor change costs
+10 units. These weights are routing preferences, not measured travel times.
+
+Corridor paths share longitudinal centre lines inferred from long parallel
+wall sections. Short branches connect doors to these lines. The preference
+for straight runs only affects geometry generation, leaving published edge
+costs based on actual segment lengths and the penalties above.

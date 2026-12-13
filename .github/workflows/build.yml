@@ -19,9 +19,9 @@ jobs:
       - name: Install build dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends gdal-bin just
+          sudo apt-get install -y --no-install-recommends gdal-bin python3-gdal just
       - name: Build GeoJSON and door connections
-        run: just build
+        run: PATH="/usr/bin:$PATH" just check
       - uses: actions/upload-artifact@v7
         with:
           path: build/building.geojson
@@ -45,6 +45,16 @@ jobs:
       - uses: actions/upload-artifact@v7
         with:
           path: build/stairs.geojson
+          archive: false
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          path: build/waypoints.geojson
+          archive: false
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          path: build/paths.geojson
           archive: false
           if-no-files-found: error
       - uses: actions/upload-artifact@v7
