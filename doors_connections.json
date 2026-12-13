@@ -1,0 +1,7492 @@
+[
+  {
+    "door_id": 1,
+    "object_type": "rooms",
+    "object_id": 650
+  },
+  {
+    "door_id": 2,
+    "object_type": "rooms",
+    "object_id": 650
+  },
+  {
+    "door_id": 3,
+    "object_type": "rooms",
+    "object_id": 649
+  },
+  {
+    "door_id": 3,
+    "object_type": "rooms",
+    "object_id": 650
+  },
+  {
+    "door_id": 4,
+    "object_type": "rooms",
+    "object_id": 650
+  },
+  {
+    "door_id": 4,
+    "object_type": "rooms",
+    "object_id": 651
+  },
+  {
+    "door_id": 5,
+    "object_type": "corridors",
+    "object_id": 8
+  },
+  {
+    "door_id": 5,
+    "object_type": "rooms",
+    "object_id": 651
+  },
+  {
+    "door_id": 6,
+    "object_type": "corridors",
+    "object_id": 8
+  },
+  {
+    "door_id": 6,
+    "object_type": "rooms",
+    "object_id": 649
+  },
+  {
+    "door_id": 7,
+    "object_type": "corridors",
+    "object_id": 8
+  },
+  {
+    "door_id": 7,
+    "object_type": "stairs",
+    "object_id": 50
+  },
+  {
+    "door_id": 8,
+    "object_type": "corridors",
+    "object_id": 8
+  },
+  {
+    "door_id": 8,
+    "object_type": "stairs",
+    "object_id": 41
+  },
+  {
+    "door_id": 9,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 9,
+    "object_type": "stairs",
+    "object_id": 41
+  },
+  {
+    "door_id": 10,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 10,
+    "object_type": "rooms",
+    "object_id": 546
+  },
+  {
+    "door_id": 11,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 11,
+    "object_type": "rooms",
+    "object_id": 545
+  },
+  {
+    "door_id": 12,
+    "object_type": "rooms",
+    "object_id": 544
+  },
+  {
+    "door_id": 12,
+    "object_type": "rooms",
+    "object_id": 545
+  },
+  {
+    "door_id": 13,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 13,
+    "object_type": "rooms",
+    "object_id": 544
+  },
+  {
+    "door_id": 14,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 14,
+    "object_type": "rooms",
+    "object_id": 543
+  },
+  {
+    "door_id": 15,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 15,
+    "object_type": "rooms",
+    "object_id": 542
+  },
+  {
+    "door_id": 16,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 16,
+    "object_type": "stairs",
+    "object_id": 46
+  },
+  {
+    "door_id": 17,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 17,
+    "object_type": "rooms",
+    "object_id": 541
+  },
+  {
+    "door_id": 18,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 18,
+    "object_type": "rooms",
+    "object_id": 540
+  },
+  {
+    "door_id": 19,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 19,
+    "object_type": "rooms",
+    "object_id": 539
+  },
+  {
+    "door_id": 20,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 20,
+    "object_type": "rooms",
+    "object_id": 538
+  },
+  {
+    "door_id": 21,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 21,
+    "object_type": "rooms",
+    "object_id": 537
+  },
+  {
+    "door_id": 22,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 22,
+    "object_type": "rooms",
+    "object_id": 536
+  },
+  {
+    "door_id": 23,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 23,
+    "object_type": "rooms",
+    "object_id": 535
+  },
+  {
+    "door_id": 24,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 24,
+    "object_type": "rooms",
+    "object_id": 534
+  },
+  {
+    "door_id": 25,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 25,
+    "object_type": "rooms",
+    "object_id": 533
+  },
+  {
+    "door_id": 26,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 26,
+    "object_type": "rooms",
+    "object_id": 532
+  },
+  {
+    "door_id": 27,
+    "object_type": "corridors",
+    "object_id": 9
+  },
+  {
+    "door_id": 27,
+    "object_type": "rooms",
+    "object_id": 531
+  },
+  {
+    "door_id": 28,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 28,
+    "object_type": "rooms",
+    "object_id": 561
+  },
+  {
+    "door_id": 29,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 29,
+    "object_type": "rooms",
+    "object_id": 562
+  },
+  {
+    "door_id": 30,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 30,
+    "object_type": "rooms",
+    "object_id": 563
+  },
+  {
+    "door_id": 31,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 31,
+    "object_type": "rooms",
+    "object_id": 564
+  },
+  {
+    "door_id": 32,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 32,
+    "object_type": "rooms",
+    "object_id": 565
+  },
+  {
+    "door_id": 33,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 33,
+    "object_type": "rooms",
+    "object_id": 566
+  },
+  {
+    "door_id": 34,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 34,
+    "object_type": "rooms",
+    "object_id": 567
+  },
+  {
+    "door_id": 35,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 35,
+    "object_type": "rooms",
+    "object_id": 568
+  },
+  {
+    "door_id": 36,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 36,
+    "object_type": "rooms",
+    "object_id": 568
+  },
+  {
+    "door_id": 37,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 37,
+    "object_type": "rooms",
+    "object_id": 569
+  },
+  {
+    "door_id": 38,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 38,
+    "object_type": "rooms",
+    "object_id": 569
+  },
+  {
+    "door_id": 39,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 39,
+    "object_type": "rooms",
+    "object_id": 570
+  },
+  {
+    "door_id": 40,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 40,
+    "object_type": "rooms",
+    "object_id": 570
+  },
+  {
+    "door_id": 41,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 41,
+    "object_type": "rooms",
+    "object_id": 571
+  },
+  {
+    "door_id": 42,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 42,
+    "object_type": "rooms",
+    "object_id": 572
+  },
+  {
+    "door_id": 43,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 43,
+    "object_type": "rooms",
+    "object_id": 573
+  },
+  {
+    "door_id": 44,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 44,
+    "object_type": "rooms",
+    "object_id": 574
+  },
+  {
+    "door_id": 45,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 45,
+    "object_type": "rooms",
+    "object_id": 575
+  },
+  {
+    "door_id": 46,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 46,
+    "object_type": "rooms",
+    "object_id": 576
+  },
+  {
+    "door_id": 47,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 47,
+    "object_type": "rooms",
+    "object_id": 577
+  },
+  {
+    "door_id": 48,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 48,
+    "object_type": "rooms",
+    "object_id": 578
+  },
+  {
+    "door_id": 49,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 49,
+    "object_type": "rooms",
+    "object_id": 579
+  },
+  {
+    "door_id": 50,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 50,
+    "object_type": "rooms",
+    "object_id": 580
+  },
+  {
+    "door_id": 51,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 51,
+    "object_type": "rooms",
+    "object_id": 581
+  },
+  {
+    "door_id": 52,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 52,
+    "object_type": "rooms",
+    "object_id": 582
+  },
+  {
+    "door_id": 53,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 53,
+    "object_type": "rooms",
+    "object_id": 583
+  },
+  {
+    "door_id": 54,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 54,
+    "object_type": "rooms",
+    "object_id": 584
+  },
+  {
+    "door_id": 55,
+    "object_type": "rooms",
+    "object_id": 584
+  },
+  {
+    "door_id": 55,
+    "object_type": "rooms",
+    "object_id": 585
+  },
+  {
+    "door_id": 56,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 56,
+    "object_type": "rooms",
+    "object_id": 586
+  },
+  {
+    "door_id": 57,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 57,
+    "object_type": "stairs",
+    "object_id": 49
+  },
+  {
+    "door_id": 58,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 58,
+    "object_type": "rooms",
+    "object_id": 588
+  },
+  {
+    "door_id": 59,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 59,
+    "object_type": "rooms",
+    "object_id": 587
+  },
+  {
+    "door_id": 60,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 60,
+    "object_type": "rooms",
+    "object_id": 589
+  },
+  {
+    "door_id": 61,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 61,
+    "object_type": "rooms",
+    "object_id": 590
+  },
+  {
+    "door_id": 62,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 62,
+    "object_type": "rooms",
+    "object_id": 591
+  },
+  {
+    "door_id": 63,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 63,
+    "object_type": "rooms",
+    "object_id": 592
+  },
+  {
+    "door_id": 64,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 64,
+    "object_type": "rooms",
+    "object_id": 593
+  },
+  {
+    "door_id": 65,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 65,
+    "object_type": "stairs",
+    "object_id": 48
+  },
+  {
+    "door_id": 66,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 66,
+    "object_type": "rooms",
+    "object_id": 594
+  },
+  {
+    "door_id": 67,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 67,
+    "object_type": "rooms",
+    "object_id": 595
+  },
+  {
+    "door_id": 68,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 68,
+    "object_type": "rooms",
+    "object_id": 596
+  },
+  {
+    "door_id": 69,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 69,
+    "object_type": "rooms",
+    "object_id": 596
+  },
+  {
+    "door_id": 70,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 70,
+    "object_type": "rooms",
+    "object_id": 597
+  },
+  {
+    "door_id": 71,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 71,
+    "object_type": "rooms",
+    "object_id": 598
+  },
+  {
+    "door_id": 72,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 72,
+    "object_type": "rooms",
+    "object_id": 599
+  },
+  {
+    "door_id": 73,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 73,
+    "object_type": "rooms",
+    "object_id": 601
+  },
+  {
+    "door_id": 74,
+    "object_type": "corridors",
+    "object_id": 10
+  },
+  {
+    "door_id": 74,
+    "object_type": "stairs",
+    "object_id": 47
+  },
+  {
+    "door_id": 75,
+    "object_type": "corridors",
+    "object_id": 8
+  },
+  {
+    "door_id": 75,
+    "object_type": "stairs",
+    "object_id": 40
+  },
+  {
+    "door_id": 76,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 76,
+    "object_type": "stairs",
+    "object_id": 40
+  },
+  {
+    "door_id": 77,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 77,
+    "object_type": "rooms",
+    "object_id": 558
+  },
+  {
+    "door_id": 78,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 78,
+    "object_type": "rooms",
+    "object_id": 559
+  },
+  {
+    "door_id": 79,
+    "object_type": "rooms",
+    "object_id": 559
+  },
+  {
+    "door_id": 79,
+    "object_type": "rooms",
+    "object_id": 560
+  },
+  {
+    "door_id": 80,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 80,
+    "object_type": "rooms",
+    "object_id": 557
+  },
+  {
+    "door_id": 81,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 81,
+    "object_type": "rooms",
+    "object_id": 556
+  },
+  {
+    "door_id": 82,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 82,
+    "object_type": "rooms",
+    "object_id": 555
+  },
+  {
+    "door_id": 83,
+    "object_type": "rooms",
+    "object_id": 555
+  },
+  {
+    "door_id": 83,
+    "object_type": "rooms",
+    "object_id": 556
+  },
+  {
+    "door_id": 84,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 84,
+    "object_type": "stairs",
+    "object_id": 42
+  },
+  {
+    "door_id": 85,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 85,
+    "object_type": "rooms",
+    "object_id": 548
+  },
+  {
+    "door_id": 86,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 86,
+    "object_type": "rooms",
+    "object_id": 549
+  },
+  {
+    "door_id": 87,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 87,
+    "object_type": "rooms",
+    "object_id": 550
+  },
+  {
+    "door_id": 88,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 88,
+    "object_type": "rooms",
+    "object_id": 551
+  },
+  {
+    "door_id": 89,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 89,
+    "object_type": "rooms",
+    "object_id": 552
+  },
+  {
+    "door_id": 90,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 90,
+    "object_type": "rooms",
+    "object_id": 553
+  },
+  {
+    "door_id": 91,
+    "object_type": "corridors",
+    "object_id": 7
+  },
+  {
+    "door_id": 91,
+    "object_type": "rooms",
+    "object_id": 554
+  },
+  {
+    "door_id": 92,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 92,
+    "object_type": "stairs",
+    "object_id": 43
+  },
+  {
+    "door_id": 93,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 93,
+    "object_type": "rooms",
+    "object_id": 647
+  },
+  {
+    "door_id": 94,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 94,
+    "object_type": "rooms",
+    "object_id": 648
+  },
+  {
+    "door_id": 95,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 95,
+    "object_type": "rooms",
+    "object_id": 602
+  },
+  {
+    "door_id": 96,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 96,
+    "object_type": "rooms",
+    "object_id": 603
+  },
+  {
+    "door_id": 97,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 97,
+    "object_type": "rooms",
+    "object_id": 604
+  },
+  {
+    "door_id": 98,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 98,
+    "object_type": "rooms",
+    "object_id": 605
+  },
+  {
+    "door_id": 99,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 99,
+    "object_type": "rooms",
+    "object_id": 606
+  },
+  {
+    "door_id": 100,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 100,
+    "object_type": "rooms",
+    "object_id": 607
+  },
+  {
+    "door_id": 101,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 101,
+    "object_type": "rooms",
+    "object_id": 608
+  },
+  {
+    "door_id": 102,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 102,
+    "object_type": "rooms",
+    "object_id": 609
+  },
+  {
+    "door_id": 103,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 103,
+    "object_type": "rooms",
+    "object_id": 610
+  },
+  {
+    "door_id": 104,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 104,
+    "object_type": "rooms",
+    "object_id": 611
+  },
+  {
+    "door_id": 105,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 105,
+    "object_type": "rooms",
+    "object_id": 612
+  },
+  {
+    "door_id": 106,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 106,
+    "object_type": "rooms",
+    "object_id": 613
+  },
+  {
+    "door_id": 107,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 107,
+    "object_type": "rooms",
+    "object_id": 614
+  },
+  {
+    "door_id": 108,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 108,
+    "object_type": "rooms",
+    "object_id": 615
+  },
+  {
+    "door_id": 109,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 109,
+    "object_type": "rooms",
+    "object_id": 616
+  },
+  {
+    "door_id": 110,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 110,
+    "object_type": "rooms",
+    "object_id": 617
+  },
+  {
+    "door_id": 111,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 111,
+    "object_type": "rooms",
+    "object_id": 618
+  },
+  {
+    "door_id": 112,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 112,
+    "object_type": "rooms",
+    "object_id": 619
+  },
+  {
+    "door_id": 113,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 113,
+    "object_type": "rooms",
+    "object_id": 620
+  },
+  {
+    "door_id": 114,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 114,
+    "object_type": "rooms",
+    "object_id": 621
+  },
+  {
+    "door_id": 115,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 115,
+    "object_type": "rooms",
+    "object_id": 622
+  },
+  {
+    "door_id": 116,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 116,
+    "object_type": "rooms",
+    "object_id": 623
+  },
+  {
+    "door_id": 117,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 117,
+    "object_type": "rooms",
+    "object_id": 624
+  },
+  {
+    "door_id": 118,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 118,
+    "object_type": "rooms",
+    "object_id": 625
+  },
+  {
+    "door_id": 119,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 119,
+    "object_type": "rooms",
+    "object_id": 626
+  },
+  {
+    "door_id": 120,
+    "object_type": "rooms",
+    "object_id": 626
+  },
+  {
+    "door_id": 120,
+    "object_type": "rooms",
+    "object_id": 627
+  },
+  {
+    "door_id": 121,
+    "object_type": "rooms",
+    "object_id": 628
+  },
+  {
+    "door_id": 121,
+    "object_type": "rooms",
+    "object_id": 629
+  },
+  {
+    "door_id": 122,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 122,
+    "object_type": "rooms",
+    "object_id": 628
+  },
+  {
+    "door_id": 123,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 123,
+    "object_type": "stairs",
+    "object_id": 45
+  },
+  {
+    "door_id": 124,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 124,
+    "object_type": "rooms",
+    "object_id": 631
+  },
+  {
+    "door_id": 125,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 125,
+    "object_type": "rooms",
+    "object_id": 630
+  },
+  {
+    "door_id": 126,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 126,
+    "object_type": "rooms",
+    "object_id": 632
+  },
+  {
+    "door_id": 127,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 127,
+    "object_type": "rooms",
+    "object_id": 633
+  },
+  {
+    "door_id": 128,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 128,
+    "object_type": "rooms",
+    "object_id": 635
+  },
+  {
+    "door_id": 129,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 129,
+    "object_type": "rooms",
+    "object_id": 636
+  },
+  {
+    "door_id": 130,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 130,
+    "object_type": "rooms",
+    "object_id": 637
+  },
+  {
+    "door_id": 131,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 131,
+    "object_type": "rooms",
+    "object_id": 638
+  },
+  {
+    "door_id": 132,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 132,
+    "object_type": "stairs",
+    "object_id": 44
+  },
+  {
+    "door_id": 133,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 133,
+    "object_type": "rooms",
+    "object_id": 639
+  },
+  {
+    "door_id": 134,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 134,
+    "object_type": "rooms",
+    "object_id": 640
+  },
+  {
+    "door_id": 135,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 135,
+    "object_type": "rooms",
+    "object_id": 640
+  },
+  {
+    "door_id": 136,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 136,
+    "object_type": "rooms",
+    "object_id": 641
+  },
+  {
+    "door_id": 137,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 137,
+    "object_type": "rooms",
+    "object_id": 642
+  },
+  {
+    "door_id": 138,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 138,
+    "object_type": "rooms",
+    "object_id": 643
+  },
+  {
+    "door_id": 139,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 139,
+    "object_type": "rooms",
+    "object_id": 644
+  },
+  {
+    "door_id": 140,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 140,
+    "object_type": "rooms",
+    "object_id": 645
+  },
+  {
+    "door_id": 141,
+    "object_type": "corridors",
+    "object_id": 6
+  },
+  {
+    "door_id": 141,
+    "object_type": "rooms",
+    "object_id": 646
+  },
+  {
+    "door_id": 142,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 142,
+    "object_type": "stairs",
+    "object_id": 35
+  },
+  {
+    "door_id": 143,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 143,
+    "object_type": "rooms",
+    "object_id": 398
+  },
+  {
+    "door_id": 144,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 144,
+    "object_type": "rooms",
+    "object_id": 397
+  },
+  {
+    "door_id": 145,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 145,
+    "object_type": "rooms",
+    "object_id": 396
+  },
+  {
+    "door_id": 146,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 146,
+    "object_type": "rooms",
+    "object_id": 395
+  },
+  {
+    "door_id": 147,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 147,
+    "object_type": "rooms",
+    "object_id": 394
+  },
+  {
+    "door_id": 148,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 148,
+    "object_type": "rooms",
+    "object_id": 393
+  },
+  {
+    "door_id": 149,
+    "object_type": "rooms",
+    "object_id": 392
+  },
+  {
+    "door_id": 149,
+    "object_type": "rooms",
+    "object_id": 393
+  },
+  {
+    "door_id": 150,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 150,
+    "object_type": "rooms",
+    "object_id": 390
+  },
+  {
+    "door_id": 151,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 151,
+    "object_type": "rooms",
+    "object_id": 391
+  },
+  {
+    "door_id": 152,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 152,
+    "object_type": "rooms",
+    "object_id": 389
+  },
+  {
+    "door_id": 153,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 153,
+    "object_type": "rooms",
+    "object_id": 388
+  },
+  {
+    "door_id": 154,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 154,
+    "object_type": "rooms",
+    "object_id": 387
+  },
+  {
+    "door_id": 155,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 155,
+    "object_type": "rooms",
+    "object_id": 387
+  },
+  {
+    "door_id": 156,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 156,
+    "object_type": "rooms",
+    "object_id": 424
+  },
+  {
+    "door_id": 157,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 157,
+    "object_type": "rooms",
+    "object_id": 424
+  },
+  {
+    "door_id": 158,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 158,
+    "object_type": "rooms",
+    "object_id": 425
+  },
+  {
+    "door_id": 159,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 159,
+    "object_type": "rooms",
+    "object_id": 426
+  },
+  {
+    "door_id": 160,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 160,
+    "object_type": "rooms",
+    "object_id": 427
+  },
+  {
+    "door_id": 161,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 161,
+    "object_type": "rooms",
+    "object_id": 428
+  },
+  {
+    "door_id": 162,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 162,
+    "object_type": "rooms",
+    "object_id": 429
+  },
+  {
+    "door_id": 163,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 163,
+    "object_type": "rooms",
+    "object_id": 430
+  },
+  {
+    "door_id": 164,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 164,
+    "object_type": "rooms",
+    "object_id": 431
+  },
+  {
+    "door_id": 165,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 165,
+    "object_type": "rooms",
+    "object_id": 432
+  },
+  {
+    "door_id": 166,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 166,
+    "object_type": "rooms",
+    "object_id": 433
+  },
+  {
+    "door_id": 167,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 167,
+    "object_type": "rooms",
+    "object_id": 434
+  },
+  {
+    "door_id": 168,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 168,
+    "object_type": "rooms",
+    "object_id": 435
+  },
+  {
+    "door_id": 169,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 169,
+    "object_type": "rooms",
+    "object_id": 436
+  },
+  {
+    "door_id": 170,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 170,
+    "object_type": "rooms",
+    "object_id": 437
+  },
+  {
+    "door_id": 171,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 171,
+    "object_type": "stairs",
+    "object_id": 32
+  },
+  {
+    "door_id": 172,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 172,
+    "object_type": "rooms",
+    "object_id": 438
+  },
+  {
+    "door_id": 173,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 173,
+    "object_type": "rooms",
+    "object_id": 439
+  },
+  {
+    "door_id": 174,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 174,
+    "object_type": "rooms",
+    "object_id": 440
+  },
+  {
+    "door_id": 175,
+    "object_type": "rooms",
+    "object_id": 440
+  },
+  {
+    "door_id": 175,
+    "object_type": "rooms",
+    "object_id": 441
+  },
+  {
+    "door_id": 176,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 176,
+    "object_type": "rooms",
+    "object_id": 441
+  },
+  {
+    "door_id": 177,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 177,
+    "object_type": "rooms",
+    "object_id": 442
+  },
+  {
+    "door_id": 178,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 178,
+    "object_type": "rooms",
+    "object_id": 443
+  },
+  {
+    "door_id": 179,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 179,
+    "object_type": "rooms",
+    "object_id": 445
+  },
+  {
+    "door_id": 180,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 180,
+    "object_type": "rooms",
+    "object_id": 446
+  },
+  {
+    "door_id": 181,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 181,
+    "object_type": "rooms",
+    "object_id": 447
+  },
+  {
+    "door_id": 182,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 182,
+    "object_type": "rooms",
+    "object_id": 448
+  },
+  {
+    "door_id": 183,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 183,
+    "object_type": "rooms",
+    "object_id": 449
+  },
+  {
+    "door_id": 184,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 184,
+    "object_type": "rooms",
+    "object_id": 450
+  },
+  {
+    "door_id": 185,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 185,
+    "object_type": "rooms",
+    "object_id": 475
+  },
+  {
+    "door_id": 186,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 186,
+    "object_type": "rooms",
+    "object_id": 451
+  },
+  {
+    "door_id": 187,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 187,
+    "object_type": "rooms",
+    "object_id": 452
+  },
+  {
+    "door_id": 188,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 188,
+    "object_type": "rooms",
+    "object_id": 453
+  },
+  {
+    "door_id": 189,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 189,
+    "object_type": "rooms",
+    "object_id": 454
+  },
+  {
+    "door_id": 190,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 190,
+    "object_type": "rooms",
+    "object_id": 455
+  },
+  {
+    "door_id": 191,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 191,
+    "object_type": "rooms",
+    "object_id": 456
+  },
+  {
+    "door_id": 192,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 192,
+    "object_type": "rooms",
+    "object_id": 457
+  },
+  {
+    "door_id": 193,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 193,
+    "object_type": "rooms",
+    "object_id": 458
+  },
+  {
+    "door_id": 194,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 194,
+    "object_type": "rooms",
+    "object_id": 459
+  },
+  {
+    "door_id": 195,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 195,
+    "object_type": "rooms",
+    "object_id": 460
+  },
+  {
+    "door_id": 196,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 196,
+    "object_type": "rooms",
+    "object_id": 461
+  },
+  {
+    "door_id": 197,
+    "object_type": "rooms",
+    "object_id": 461
+  },
+  {
+    "door_id": 197,
+    "object_type": "rooms",
+    "object_id": 462
+  },
+  {
+    "door_id": 198,
+    "object_type": "rooms",
+    "object_id": 462
+  },
+  {
+    "door_id": 198,
+    "object_type": "rooms",
+    "object_id": 463
+  },
+  {
+    "door_id": 199,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 199,
+    "object_type": "rooms",
+    "object_id": 463
+  },
+  {
+    "door_id": 200,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 200,
+    "object_type": "rooms",
+    "object_id": 464
+  },
+  {
+    "door_id": 201,
+    "object_type": "rooms",
+    "object_id": 464
+  },
+  {
+    "door_id": 201,
+    "object_type": "rooms",
+    "object_id": 465
+  },
+  {
+    "door_id": 202,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 202,
+    "object_type": "rooms",
+    "object_id": 467
+  },
+  {
+    "door_id": 203,
+    "object_type": "rooms",
+    "object_id": 466
+  },
+  {
+    "door_id": 203,
+    "object_type": "rooms",
+    "object_id": 467
+  },
+  {
+    "door_id": 204,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 204,
+    "object_type": "stairs",
+    "object_id": 34
+  },
+  {
+    "door_id": 205,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 205,
+    "object_type": "rooms",
+    "object_id": 469
+  },
+  {
+    "door_id": 206,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 206,
+    "object_type": "rooms",
+    "object_id": 468
+  },
+  {
+    "door_id": 207,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 207,
+    "object_type": "rooms",
+    "object_id": 470
+  },
+  {
+    "door_id": 208,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 208,
+    "object_type": "rooms",
+    "object_id": 471
+  },
+  {
+    "door_id": 209,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 209,
+    "object_type": "rooms",
+    "object_id": 472
+  },
+  {
+    "door_id": 210,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 210,
+    "object_type": "rooms",
+    "object_id": 473
+  },
+  {
+    "door_id": 211,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 211,
+    "object_type": "rooms",
+    "object_id": 474
+  },
+  {
+    "door_id": 212,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 212,
+    "object_type": "stairs",
+    "object_id": 33
+  },
+  {
+    "door_id": 213,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 213,
+    "object_type": "rooms",
+    "object_id": 426
+  },
+  {
+    "door_id": 214,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 214,
+    "object_type": "stairs",
+    "object_id": 26
+  },
+  {
+    "door_id": 215,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 215,
+    "object_type": "rooms",
+    "object_id": 386
+  },
+  {
+    "door_id": 216,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 216,
+    "object_type": "rooms",
+    "object_id": 385
+  },
+  {
+    "door_id": 217,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 217,
+    "object_type": "rooms",
+    "object_id": 384
+  },
+  {
+    "door_id": 218,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 218,
+    "object_type": "rooms",
+    "object_id": 383
+  },
+  {
+    "door_id": 219,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 219,
+    "object_type": "rooms",
+    "object_id": 382
+  },
+  {
+    "door_id": 220,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 220,
+    "object_type": "stairs",
+    "object_id": 31
+  },
+  {
+    "door_id": 221,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 221,
+    "object_type": "rooms",
+    "object_id": 377
+  },
+  {
+    "door_id": 222,
+    "object_type": "rooms",
+    "object_id": 377
+  },
+  {
+    "door_id": 222,
+    "object_type": "rooms",
+    "object_id": 381
+  },
+  {
+    "door_id": 223,
+    "object_type": "rooms",
+    "object_id": 380
+  },
+  {
+    "door_id": 223,
+    "object_type": "rooms",
+    "object_id": 381
+  },
+  {
+    "door_id": 224,
+    "object_type": "rooms",
+    "object_id": 379
+  },
+  {
+    "door_id": 224,
+    "object_type": "rooms",
+    "object_id": 380
+  },
+  {
+    "door_id": 225,
+    "object_type": "rooms",
+    "object_id": 377
+  },
+  {
+    "door_id": 225,
+    "object_type": "rooms",
+    "object_id": 378
+  },
+  {
+    "door_id": 226,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 226,
+    "object_type": "rooms",
+    "object_id": 376
+  },
+  {
+    "door_id": 227,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 227,
+    "object_type": "rooms",
+    "object_id": 375
+  },
+  {
+    "door_id": 228,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 228,
+    "object_type": "rooms",
+    "object_id": 374
+  },
+  {
+    "door_id": 229,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 229,
+    "object_type": "rooms",
+    "object_id": 373
+  },
+  {
+    "door_id": 230,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 230,
+    "object_type": "rooms",
+    "object_id": 372
+  },
+  {
+    "door_id": 231,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 231,
+    "object_type": "rooms",
+    "object_id": 371
+  },
+  {
+    "door_id": 232,
+    "object_type": "rooms",
+    "object_id": 370
+  },
+  {
+    "door_id": 232,
+    "object_type": "rooms",
+    "object_id": 530
+  },
+  {
+    "door_id": 233,
+    "object_type": "rooms",
+    "object_id": 369
+  },
+  {
+    "door_id": 233,
+    "object_type": "rooms",
+    "object_id": 530
+  },
+  {
+    "door_id": 234,
+    "object_type": "rooms",
+    "object_id": 368
+  },
+  {
+    "door_id": 234,
+    "object_type": "rooms",
+    "object_id": 530
+  },
+  {
+    "door_id": 235,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 235,
+    "object_type": "rooms",
+    "object_id": 530
+  },
+  {
+    "door_id": 236,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 236,
+    "object_type": "rooms",
+    "object_id": 368
+  },
+  {
+    "door_id": 237,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 237,
+    "object_type": "rooms",
+    "object_id": 367
+  },
+  {
+    "door_id": 238,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 238,
+    "object_type": "rooms",
+    "object_id": 366
+  },
+  {
+    "door_id": 239,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 239,
+    "object_type": "rooms",
+    "object_id": 399
+  },
+  {
+    "door_id": 240,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 240,
+    "object_type": "rooms",
+    "object_id": 400
+  },
+  {
+    "door_id": 241,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 241,
+    "object_type": "rooms",
+    "object_id": 401
+  },
+  {
+    "door_id": 242,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 242,
+    "object_type": "rooms",
+    "object_id": 402
+  },
+  {
+    "door_id": 243,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 243,
+    "object_type": "rooms",
+    "object_id": 403
+  },
+  {
+    "door_id": 244,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 244,
+    "object_type": "rooms",
+    "object_id": 404
+  },
+  {
+    "door_id": 245,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 245,
+    "object_type": "rooms",
+    "object_id": 405
+  },
+  {
+    "door_id": 246,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 246,
+    "object_type": "rooms",
+    "object_id": 406
+  },
+  {
+    "door_id": 247,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 247,
+    "object_type": "rooms",
+    "object_id": 407
+  },
+  {
+    "door_id": 248,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 248,
+    "object_type": "rooms",
+    "object_id": 408
+  },
+  {
+    "door_id": 249,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 249,
+    "object_type": "rooms",
+    "object_id": 408
+  },
+  {
+    "door_id": 250,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 250,
+    "object_type": "rooms",
+    "object_id": 476
+  },
+  {
+    "door_id": 251,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 251,
+    "object_type": "rooms",
+    "object_id": 477
+  },
+  {
+    "door_id": 252,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 252,
+    "object_type": "stairs",
+    "object_id": 25
+  },
+  {
+    "door_id": 253,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 253,
+    "object_type": "rooms",
+    "object_id": 423
+  },
+  {
+    "door_id": 254,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 254,
+    "object_type": "rooms",
+    "object_id": 422
+  },
+  {
+    "door_id": 255,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 255,
+    "object_type": "rooms",
+    "object_id": 421
+  },
+  {
+    "door_id": 256,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 256,
+    "object_type": "rooms",
+    "object_id": 420
+  },
+  {
+    "door_id": 257,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 257,
+    "object_type": "rooms",
+    "object_id": 419
+  },
+  {
+    "door_id": 258,
+    "object_type": "rooms",
+    "object_id": 417
+  },
+  {
+    "door_id": 258,
+    "object_type": "rooms",
+    "object_id": 418
+  },
+  {
+    "door_id": 259,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 259,
+    "object_type": "rooms",
+    "object_id": 417
+  },
+  {
+    "door_id": 260,
+    "object_type": "rooms",
+    "object_id": 416
+  },
+  {
+    "door_id": 260,
+    "object_type": "rooms",
+    "object_id": 417
+  },
+  {
+    "door_id": 261,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 261,
+    "object_type": "stairs",
+    "object_id": 27
+  },
+  {
+    "door_id": 262,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 262,
+    "object_type": "rooms",
+    "object_id": 414
+  },
+  {
+    "door_id": 263,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 263,
+    "object_type": "rooms",
+    "object_id": 415
+  },
+  {
+    "door_id": 264,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 264,
+    "object_type": "rooms",
+    "object_id": 529
+  },
+  {
+    "door_id": 265,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 265,
+    "object_type": "rooms",
+    "object_id": 528
+  },
+  {
+    "door_id": 266,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 266,
+    "object_type": "rooms",
+    "object_id": 527
+  },
+  {
+    "door_id": 267,
+    "object_type": "rooms",
+    "object_id": 525
+  },
+  {
+    "door_id": 267,
+    "object_type": "rooms",
+    "object_id": 526
+  },
+  {
+    "door_id": 268,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 268,
+    "object_type": "rooms",
+    "object_id": 525
+  },
+  {
+    "door_id": 269,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 269,
+    "object_type": "rooms",
+    "object_id": 524
+  },
+  {
+    "door_id": 270,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 270,
+    "object_type": "rooms",
+    "object_id": 523
+  },
+  {
+    "door_id": 271,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 271,
+    "object_type": "rooms",
+    "object_id": 522
+  },
+  {
+    "door_id": 272,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 272,
+    "object_type": "rooms",
+    "object_id": 520
+  },
+  {
+    "door_id": 273,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 273,
+    "object_type": "rooms",
+    "object_id": 521
+  },
+  {
+    "door_id": 274,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 274,
+    "object_type": "stairs",
+    "object_id": 28
+  },
+  {
+    "door_id": 275,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 275,
+    "object_type": "rooms",
+    "object_id": 518
+  },
+  {
+    "door_id": 276,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 276,
+    "object_type": "rooms",
+    "object_id": 519
+  },
+  {
+    "door_id": 277,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 277,
+    "object_type": "rooms",
+    "object_id": 517
+  },
+  {
+    "door_id": 278,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 278,
+    "object_type": "rooms",
+    "object_id": 516
+  },
+  {
+    "door_id": 279,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 279,
+    "object_type": "rooms",
+    "object_id": 515
+  },
+  {
+    "door_id": 280,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 280,
+    "object_type": "rooms",
+    "object_id": 514
+  },
+  {
+    "door_id": 281,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 281,
+    "object_type": "rooms",
+    "object_id": 513
+  },
+  {
+    "door_id": 282,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 282,
+    "object_type": "rooms",
+    "object_id": 512
+  },
+  {
+    "door_id": 283,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 283,
+    "object_type": "rooms",
+    "object_id": 511
+  },
+  {
+    "door_id": 284,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 284,
+    "object_type": "rooms",
+    "object_id": 510
+  },
+  {
+    "door_id": 285,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 285,
+    "object_type": "rooms",
+    "object_id": 509
+  },
+  {
+    "door_id": 286,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 286,
+    "object_type": "rooms",
+    "object_id": 508
+  },
+  {
+    "door_id": 287,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 287,
+    "object_type": "rooms",
+    "object_id": 507
+  },
+  {
+    "door_id": 288,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 288,
+    "object_type": "rooms",
+    "object_id": 506
+  },
+  {
+    "door_id": 289,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 289,
+    "object_type": "rooms",
+    "object_id": 505
+  },
+  {
+    "door_id": 290,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 290,
+    "object_type": "rooms",
+    "object_id": 504
+  },
+  {
+    "door_id": 291,
+    "object_type": "rooms",
+    "object_id": 504
+  },
+  {
+    "door_id": 291,
+    "object_type": "rooms",
+    "object_id": 505
+  },
+  {
+    "door_id": 292,
+    "object_type": "rooms",
+    "object_id": 505
+  },
+  {
+    "door_id": 292,
+    "object_type": "rooms",
+    "object_id": 506
+  },
+  {
+    "door_id": 293,
+    "object_type": "rooms",
+    "object_id": 508
+  },
+  {
+    "door_id": 293,
+    "object_type": "rooms",
+    "object_id": 509
+  },
+  {
+    "door_id": 294,
+    "object_type": "rooms",
+    "object_id": 511
+  },
+  {
+    "door_id": 294,
+    "object_type": "rooms",
+    "object_id": 512
+  },
+  {
+    "door_id": 295,
+    "object_type": "rooms",
+    "object_id": 512
+  },
+  {
+    "door_id": 295,
+    "object_type": "rooms",
+    "object_id": 513
+  },
+  {
+    "door_id": 296,
+    "object_type": "rooms",
+    "object_id": 514
+  },
+  {
+    "door_id": 296,
+    "object_type": "rooms",
+    "object_id": 515
+  },
+  {
+    "door_id": 297,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 297,
+    "object_type": "rooms",
+    "object_id": 503
+  },
+  {
+    "door_id": 298,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 298,
+    "object_type": "stairs",
+    "object_id": 29
+  },
+  {
+    "door_id": 299,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 299,
+    "object_type": "rooms",
+    "object_id": 502
+  },
+  {
+    "door_id": 300,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 300,
+    "object_type": "rooms",
+    "object_id": 501
+  },
+  {
+    "door_id": 301,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 301,
+    "object_type": "rooms",
+    "object_id": 500
+  },
+  {
+    "door_id": 302,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 302,
+    "object_type": "rooms",
+    "object_id": 499
+  },
+  {
+    "door_id": 303,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 303,
+    "object_type": "rooms",
+    "object_id": 498
+  },
+  {
+    "door_id": 304,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 304,
+    "object_type": "rooms",
+    "object_id": 497
+  },
+  {
+    "door_id": 305,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 305,
+    "object_type": "rooms",
+    "object_id": 496
+  },
+  {
+    "door_id": 306,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 306,
+    "object_type": "rooms",
+    "object_id": 495
+  },
+  {
+    "door_id": 307,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 307,
+    "object_type": "rooms",
+    "object_id": 494
+  },
+  {
+    "door_id": 308,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 308,
+    "object_type": "rooms",
+    "object_id": 493
+  },
+  {
+    "door_id": 309,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 309,
+    "object_type": "rooms",
+    "object_id": 492
+  },
+  {
+    "door_id": 310,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 310,
+    "object_type": "rooms",
+    "object_id": 491
+  },
+  {
+    "door_id": 311,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 311,
+    "object_type": "rooms",
+    "object_id": 490
+  },
+  {
+    "door_id": 312,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 312,
+    "object_type": "rooms",
+    "object_id": 489
+  },
+  {
+    "door_id": 313,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 313,
+    "object_type": "rooms",
+    "object_id": 488
+  },
+  {
+    "door_id": 314,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 314,
+    "object_type": "stairs",
+    "object_id": 30
+  },
+  {
+    "door_id": 315,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 315,
+    "object_type": "rooms",
+    "object_id": 487
+  },
+  {
+    "door_id": 316,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 316,
+    "object_type": "rooms",
+    "object_id": 486
+  },
+  {
+    "door_id": 317,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 317,
+    "object_type": "rooms",
+    "object_id": 485
+  },
+  {
+    "door_id": 318,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 318,
+    "object_type": "rooms",
+    "object_id": 484
+  },
+  {
+    "door_id": 319,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 319,
+    "object_type": "rooms",
+    "object_id": 483
+  },
+  {
+    "door_id": 320,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 320,
+    "object_type": "rooms",
+    "object_id": 482
+  },
+  {
+    "door_id": 321,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 321,
+    "object_type": "rooms",
+    "object_id": 481
+  },
+  {
+    "door_id": 322,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 322,
+    "object_type": "rooms",
+    "object_id": 480
+  },
+  {
+    "door_id": 323,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 323,
+    "object_type": "rooms",
+    "object_id": 479
+  },
+  {
+    "door_id": 324,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 324,
+    "object_type": "rooms",
+    "object_id": 478
+  },
+  {
+    "door_id": 325,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 325,
+    "object_type": "rooms",
+    "object_id": 410
+  },
+  {
+    "door_id": 326,
+    "object_type": "rooms",
+    "object_id": 409
+  },
+  {
+    "door_id": 326,
+    "object_type": "rooms",
+    "object_id": 410
+  },
+  {
+    "door_id": 327,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 327,
+    "object_type": "rooms",
+    "object_id": 409
+  },
+  {
+    "door_id": 328,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 328,
+    "object_type": "rooms",
+    "object_id": 411
+  },
+  {
+    "door_id": 329,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 329,
+    "object_type": "rooms",
+    "object_id": 412
+  },
+  {
+    "door_id": 330,
+    "object_type": "corridors",
+    "object_id": 5
+  },
+  {
+    "door_id": 330,
+    "object_type": "rooms",
+    "object_id": 413
+  },
+  {
+    "door_id": 335,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 335,
+    "object_type": "stairs",
+    "object_id": 16
+  },
+  {
+    "door_id": 336,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 336,
+    "object_type": "rooms",
+    "object_id": 232
+  },
+  {
+    "door_id": 337,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 337,
+    "object_type": "rooms",
+    "object_id": 231
+  },
+  {
+    "door_id": 338,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 338,
+    "object_type": "rooms",
+    "object_id": 214
+  },
+  {
+    "door_id": 339,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 339,
+    "object_type": "rooms",
+    "object_id": 215
+  },
+  {
+    "door_id": 340,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 340,
+    "object_type": "rooms",
+    "object_id": 216
+  },
+  {
+    "door_id": 341,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 341,
+    "object_type": "rooms",
+    "object_id": 230
+  },
+  {
+    "door_id": 342,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 342,
+    "object_type": "rooms",
+    "object_id": 229
+  },
+  {
+    "door_id": 343,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 343,
+    "object_type": "rooms",
+    "object_id": 217
+  },
+  {
+    "door_id": 344,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 344,
+    "object_type": "rooms",
+    "object_id": 218
+  },
+  {
+    "door_id": 345,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 345,
+    "object_type": "rooms",
+    "object_id": 228
+  },
+  {
+    "door_id": 346,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 346,
+    "object_type": "rooms",
+    "object_id": 219
+  },
+  {
+    "door_id": 347,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 347,
+    "object_type": "rooms",
+    "object_id": 227
+  },
+  {
+    "door_id": 348,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 348,
+    "object_type": "stairs",
+    "object_id": 21
+  },
+  {
+    "door_id": 349,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 349,
+    "object_type": "rooms",
+    "object_id": 220
+  },
+  {
+    "door_id": 350,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 350,
+    "object_type": "rooms",
+    "object_id": 221
+  },
+  {
+    "door_id": 351,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 351,
+    "object_type": "rooms",
+    "object_id": 222
+  },
+  {
+    "door_id": 352,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 352,
+    "object_type": "rooms",
+    "object_id": 224
+  },
+  {
+    "door_id": 353,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 353,
+    "object_type": "rooms",
+    "object_id": 223
+  },
+  {
+    "door_id": 354,
+    "object_type": "rooms",
+    "object_id": 223
+  },
+  {
+    "door_id": 354,
+    "object_type": "rooms",
+    "object_id": 226
+  },
+  {
+    "door_id": 355,
+    "object_type": "rooms",
+    "object_id": 224
+  },
+  {
+    "door_id": 355,
+    "object_type": "rooms",
+    "object_id": 225
+  },
+  {
+    "door_id": 356,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 356,
+    "object_type": "rooms",
+    "object_id": 233
+  },
+  {
+    "door_id": 357,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 357,
+    "object_type": "rooms",
+    "object_id": 233
+  },
+  {
+    "door_id": 358,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 358,
+    "object_type": "rooms",
+    "object_id": 269
+  },
+  {
+    "door_id": 359,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 359,
+    "object_type": "rooms",
+    "object_id": 270
+  },
+  {
+    "door_id": 360,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 360,
+    "object_type": "rooms",
+    "object_id": 308
+  },
+  {
+    "door_id": 361,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 361,
+    "object_type": "rooms",
+    "object_id": 286
+  },
+  {
+    "door_id": 362,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 362,
+    "object_type": "rooms",
+    "object_id": 285
+  },
+  {
+    "door_id": 363,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 363,
+    "object_type": "rooms",
+    "object_id": 284
+  },
+  {
+    "door_id": 364,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 364,
+    "object_type": "rooms",
+    "object_id": 271
+  },
+  {
+    "door_id": 365,
+    "object_type": "rooms",
+    "object_id": 271
+  },
+  {
+    "door_id": 365,
+    "object_type": "rooms",
+    "object_id": 272
+  },
+  {
+    "door_id": 366,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 366,
+    "object_type": "rooms",
+    "object_id": 283
+  },
+  {
+    "door_id": 367,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 367,
+    "object_type": "rooms",
+    "object_id": 273
+  },
+  {
+    "door_id": 368,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 368,
+    "object_type": "rooms",
+    "object_id": 274
+  },
+  {
+    "door_id": 369,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 369,
+    "object_type": "rooms",
+    "object_id": 282
+  },
+  {
+    "door_id": 370,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 370,
+    "object_type": "rooms",
+    "object_id": 275
+  },
+  {
+    "door_id": 371,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 371,
+    "object_type": "stairs",
+    "object_id": 22
+  },
+  {
+    "door_id": 372,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 372,
+    "object_type": "rooms",
+    "object_id": 277
+  },
+  {
+    "door_id": 373,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 373,
+    "object_type": "rooms",
+    "object_id": 278
+  },
+  {
+    "door_id": 374,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 374,
+    "object_type": "rooms",
+    "object_id": 280
+  },
+  {
+    "door_id": 375,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 375,
+    "object_type": "rooms",
+    "object_id": 281
+  },
+  {
+    "door_id": 376,
+    "object_type": "rooms",
+    "object_id": 276
+  },
+  {
+    "door_id": 376,
+    "object_type": "rooms",
+    "object_id": 277
+  },
+  {
+    "door_id": 377,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 377,
+    "object_type": "rooms",
+    "object_id": 309
+  },
+  {
+    "door_id": 378,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 378,
+    "object_type": "rooms",
+    "object_id": 307
+  },
+  {
+    "door_id": 379,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 379,
+    "object_type": "stairs",
+    "object_id": 23
+  },
+  {
+    "door_id": 380,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 380,
+    "object_type": "rooms",
+    "object_id": 287
+  },
+  {
+    "door_id": 381,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 381,
+    "object_type": "rooms",
+    "object_id": 288
+  },
+  {
+    "door_id": 382,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 382,
+    "object_type": "rooms",
+    "object_id": 304
+  },
+  {
+    "door_id": 383,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 383,
+    "object_type": "rooms",
+    "object_id": 289
+  },
+  {
+    "door_id": 384,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 384,
+    "object_type": "rooms",
+    "object_id": 290
+  },
+  {
+    "door_id": 385,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 385,
+    "object_type": "rooms",
+    "object_id": 303
+  },
+  {
+    "door_id": 386,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 386,
+    "object_type": "rooms",
+    "object_id": 291
+  },
+  {
+    "door_id": 387,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 387,
+    "object_type": "rooms",
+    "object_id": 292
+  },
+  {
+    "door_id": 388,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 388,
+    "object_type": "rooms",
+    "object_id": 302
+  },
+  {
+    "door_id": 389,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 389,
+    "object_type": "rooms",
+    "object_id": 293
+  },
+  {
+    "door_id": 390,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 390,
+    "object_type": "rooms",
+    "object_id": 301
+  },
+  {
+    "door_id": 391,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 391,
+    "object_type": "rooms",
+    "object_id": 294
+  },
+  {
+    "door_id": 392,
+    "object_type": "rooms",
+    "object_id": 293
+  },
+  {
+    "door_id": 392,
+    "object_type": "rooms",
+    "object_id": 294
+  },
+  {
+    "door_id": 393,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 393,
+    "object_type": "rooms",
+    "object_id": 299
+  },
+  {
+    "door_id": 394,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 394,
+    "object_type": "rooms",
+    "object_id": 300
+  },
+  {
+    "door_id": 395,
+    "object_type": "rooms",
+    "object_id": 294
+  },
+  {
+    "door_id": 395,
+    "object_type": "rooms",
+    "object_id": 295
+  },
+  {
+    "door_id": 396,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 396,
+    "object_type": "rooms",
+    "object_id": 295
+  },
+  {
+    "door_id": 397,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 397,
+    "object_type": "stairs",
+    "object_id": 24
+  },
+  {
+    "door_id": 398,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 398,
+    "object_type": "rooms",
+    "object_id": 296
+  },
+  {
+    "door_id": 399,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 399,
+    "object_type": "rooms",
+    "object_id": 297
+  },
+  {
+    "door_id": 400,
+    "object_type": "rooms",
+    "object_id": 297
+  },
+  {
+    "door_id": 400,
+    "object_type": "rooms",
+    "object_id": 306
+  },
+  {
+    "door_id": 401,
+    "object_type": "rooms",
+    "object_id": 305
+  },
+  {
+    "door_id": 401,
+    "object_type": "rooms",
+    "object_id": 306
+  },
+  {
+    "door_id": 402,
+    "object_type": "rooms",
+    "object_id": 298
+  },
+  {
+    "door_id": 402,
+    "object_type": "rooms",
+    "object_id": 305
+  },
+  {
+    "door_id": 403,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 403,
+    "object_type": "rooms",
+    "object_id": 298
+  },
+  {
+    "door_id": 404,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 404,
+    "object_type": "rooms",
+    "object_id": 250
+  },
+  {
+    "door_id": 405,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 405,
+    "object_type": "rooms",
+    "object_id": 251
+  },
+  {
+    "door_id": 406,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 406,
+    "object_type": "rooms",
+    "object_id": 253
+  },
+  {
+    "door_id": 407,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 407,
+    "object_type": "rooms",
+    "object_id": 252
+  },
+  {
+    "door_id": 408,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 408,
+    "object_type": "rooms",
+    "object_id": 254
+  },
+  {
+    "door_id": 409,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 409,
+    "object_type": "rooms",
+    "object_id": 234
+  },
+  {
+    "door_id": 410,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 410,
+    "object_type": "rooms",
+    "object_id": 234
+  },
+  {
+    "door_id": 411,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 411,
+    "object_type": "rooms",
+    "object_id": 255
+  },
+  {
+    "door_id": 412,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 412,
+    "object_type": "rooms",
+    "object_id": 256
+  },
+  {
+    "door_id": 413,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 413,
+    "object_type": "rooms",
+    "object_id": 257
+  },
+  {
+    "door_id": 414,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 414,
+    "object_type": "rooms",
+    "object_id": 235
+  },
+  {
+    "door_id": 415,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 415,
+    "object_type": "rooms",
+    "object_id": 236
+  },
+  {
+    "door_id": 416,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 416,
+    "object_type": "rooms",
+    "object_id": 236
+  },
+  {
+    "door_id": 417,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 417,
+    "object_type": "rooms",
+    "object_id": 237
+  },
+  {
+    "door_id": 418,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 418,
+    "object_type": "stairs",
+    "object_id": 15
+  },
+  {
+    "door_id": 419,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 419,
+    "object_type": "rooms",
+    "object_id": 249
+  },
+  {
+    "door_id": 420,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 420,
+    "object_type": "rooms",
+    "object_id": 248
+  },
+  {
+    "door_id": 421,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 421,
+    "object_type": "rooms",
+    "object_id": 247
+  },
+  {
+    "door_id": 422,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 422,
+    "object_type": "stairs",
+    "object_id": 39
+  },
+  {
+    "door_id": 423,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 423,
+    "object_type": "stairs",
+    "object_id": 38
+  },
+  {
+    "door_id": 424,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 424,
+    "object_type": "rooms",
+    "object_id": 365
+  },
+  {
+    "door_id": 425,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 425,
+    "object_type": "rooms",
+    "object_id": 261
+  },
+  {
+    "door_id": 426,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 426,
+    "object_type": "rooms",
+    "object_id": 262
+  },
+  {
+    "door_id": 427,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 427,
+    "object_type": "rooms",
+    "object_id": 263
+  },
+  {
+    "door_id": 428,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 428,
+    "object_type": "rooms",
+    "object_id": 264
+  },
+  {
+    "door_id": 429,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 429,
+    "object_type": "rooms",
+    "object_id": 265
+  },
+  {
+    "door_id": 430,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 430,
+    "object_type": "rooms",
+    "object_id": 267
+  },
+  {
+    "door_id": 431,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 431,
+    "object_type": "rooms",
+    "object_id": 266
+  },
+  {
+    "door_id": 432,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 432,
+    "object_type": "rooms",
+    "object_id": 268
+  },
+  {
+    "door_id": 433,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 433,
+    "object_type": "rooms",
+    "object_id": 268
+  },
+  {
+    "door_id": 434,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 434,
+    "object_type": "rooms",
+    "object_id": 246
+  },
+  {
+    "door_id": 435,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 435,
+    "object_type": "rooms",
+    "object_id": 245
+  },
+  {
+    "door_id": 436,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 436,
+    "object_type": "rooms",
+    "object_id": 244
+  },
+  {
+    "door_id": 437,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 437,
+    "object_type": "stairs",
+    "object_id": 17
+  },
+  {
+    "door_id": 438,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 438,
+    "object_type": "rooms",
+    "object_id": 242
+  },
+  {
+    "door_id": 439,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 439,
+    "object_type": "rooms",
+    "object_id": 243
+  },
+  {
+    "door_id": 440,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 440,
+    "object_type": "rooms",
+    "object_id": 241
+  },
+  {
+    "door_id": 441,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 441,
+    "object_type": "rooms",
+    "object_id": 240
+  },
+  {
+    "door_id": 442,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 442,
+    "object_type": "rooms",
+    "object_id": 239
+  },
+  {
+    "door_id": 443,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 443,
+    "object_type": "rooms",
+    "object_id": 238
+  },
+  {
+    "door_id": 444,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 444,
+    "object_type": "rooms",
+    "object_id": 338
+  },
+  {
+    "door_id": 445,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 445,
+    "object_type": "rooms",
+    "object_id": 339
+  },
+  {
+    "door_id": 446,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 446,
+    "object_type": "rooms",
+    "object_id": 340
+  },
+  {
+    "door_id": 447,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 447,
+    "object_type": "rooms",
+    "object_id": 341
+  },
+  {
+    "door_id": 448,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 448,
+    "object_type": "rooms",
+    "object_id": 361
+  },
+  {
+    "door_id": 449,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 449,
+    "object_type": "rooms",
+    "object_id": 360
+  },
+  {
+    "door_id": 450,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 450,
+    "object_type": "rooms",
+    "object_id": 359
+  },
+  {
+    "door_id": 451,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 451,
+    "object_type": "rooms",
+    "object_id": 342
+  },
+  {
+    "door_id": 452,
+    "object_type": "rooms",
+    "object_id": 341
+  },
+  {
+    "door_id": 452,
+    "object_type": "rooms",
+    "object_id": 342
+  },
+  {
+    "door_id": 453,
+    "object_type": "rooms",
+    "object_id": 342
+  },
+  {
+    "door_id": 453,
+    "object_type": "rooms",
+    "object_id": 343
+  },
+  {
+    "door_id": 454,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 454,
+    "object_type": "rooms",
+    "object_id": 343
+  },
+  {
+    "door_id": 455,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 455,
+    "object_type": "rooms",
+    "object_id": 359
+  },
+  {
+    "door_id": 456,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 456,
+    "object_type": "rooms",
+    "object_id": 358
+  },
+  {
+    "door_id": 457,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 457,
+    "object_type": "rooms",
+    "object_id": 344
+  },
+  {
+    "door_id": 458,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 458,
+    "object_type": "rooms",
+    "object_id": 357
+  },
+  {
+    "door_id": 459,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 459,
+    "object_type": "rooms",
+    "object_id": 356
+  },
+  {
+    "door_id": 460,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 460,
+    "object_type": "rooms",
+    "object_id": 345
+  },
+  {
+    "door_id": 461,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 461,
+    "object_type": "rooms",
+    "object_id": 346
+  },
+  {
+    "door_id": 462,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 462,
+    "object_type": "rooms",
+    "object_id": 347
+  },
+  {
+    "door_id": 463,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 463,
+    "object_type": "rooms",
+    "object_id": 355
+  },
+  {
+    "door_id": 464,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 464,
+    "object_type": "rooms",
+    "object_id": 354
+  },
+  {
+    "door_id": 465,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 465,
+    "object_type": "stairs",
+    "object_id": 20
+  },
+  {
+    "door_id": 466,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 466,
+    "object_type": "rooms",
+    "object_id": 348
+  },
+  {
+    "door_id": 467,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 467,
+    "object_type": "rooms",
+    "object_id": 353
+  },
+  {
+    "door_id": 468,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 468,
+    "object_type": "rooms",
+    "object_id": 352
+  },
+  {
+    "door_id": 469,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 469,
+    "object_type": "rooms",
+    "object_id": 351
+  },
+  {
+    "door_id": 470,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 470,
+    "object_type": "rooms",
+    "object_id": 350
+  },
+  {
+    "door_id": 471,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 471,
+    "object_type": "rooms",
+    "object_id": 349
+  },
+  {
+    "door_id": 472,
+    "object_type": "rooms",
+    "object_id": 348
+  },
+  {
+    "door_id": 472,
+    "object_type": "rooms",
+    "object_id": 349
+  },
+  {
+    "door_id": 473,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 473,
+    "object_type": "stairs",
+    "object_id": 19
+  },
+  {
+    "door_id": 474,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 474,
+    "object_type": "rooms",
+    "object_id": 364
+  },
+  {
+    "door_id": 475,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 475,
+    "object_type": "rooms",
+    "object_id": 364
+  },
+  {
+    "door_id": 476,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 476,
+    "object_type": "rooms",
+    "object_id": 310
+  },
+  {
+    "door_id": 477,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 477,
+    "object_type": "rooms",
+    "object_id": 337
+  },
+  {
+    "door_id": 478,
+    "object_type": "rooms",
+    "object_id": 336
+  },
+  {
+    "door_id": 478,
+    "object_type": "rooms",
+    "object_id": 337
+  },
+  {
+    "door_id": 479,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 479,
+    "object_type": "rooms",
+    "object_id": 336
+  },
+  {
+    "door_id": 480,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 480,
+    "object_type": "rooms",
+    "object_id": 311
+  },
+  {
+    "door_id": 481,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 481,
+    "object_type": "rooms",
+    "object_id": 312
+  },
+  {
+    "door_id": 482,
+    "object_type": "rooms",
+    "object_id": 313
+  },
+  {
+    "door_id": 482,
+    "object_type": "rooms",
+    "object_id": 314
+  },
+  {
+    "door_id": 483,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 483,
+    "object_type": "rooms",
+    "object_id": 314
+  },
+  {
+    "door_id": 484,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 484,
+    "object_type": "rooms",
+    "object_id": 335
+  },
+  {
+    "door_id": 485,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 485,
+    "object_type": "rooms",
+    "object_id": 334
+  },
+  {
+    "door_id": 486,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 486,
+    "object_type": "rooms",
+    "object_id": 333
+  },
+  {
+    "door_id": 487,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 487,
+    "object_type": "rooms",
+    "object_id": 315
+  },
+  {
+    "door_id": 488,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 488,
+    "object_type": "rooms",
+    "object_id": 332
+  },
+  {
+    "door_id": 489,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 489,
+    "object_type": "rooms",
+    "object_id": 316
+  },
+  {
+    "door_id": 490,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 490,
+    "object_type": "rooms",
+    "object_id": 317
+  },
+  {
+    "door_id": 491,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 491,
+    "object_type": "rooms",
+    "object_id": 318
+  },
+  {
+    "door_id": 492,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 492,
+    "object_type": "rooms",
+    "object_id": 331
+  },
+  {
+    "door_id": 493,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 493,
+    "object_type": "rooms",
+    "object_id": 330
+  },
+  {
+    "door_id": 494,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 494,
+    "object_type": "rooms",
+    "object_id": 329
+  },
+  {
+    "door_id": 495,
+    "object_type": "rooms",
+    "object_id": 328
+  },
+  {
+    "door_id": 495,
+    "object_type": "rooms",
+    "object_id": 329
+  },
+  {
+    "door_id": 496,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 496,
+    "object_type": "stairs",
+    "object_id": 18
+  },
+  {
+    "door_id": 497,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 497,
+    "object_type": "rooms",
+    "object_id": 324
+  },
+  {
+    "door_id": 498,
+    "object_type": "corridors",
+    "object_id": 4
+  },
+  {
+    "door_id": 498,
+    "object_type": "rooms",
+    "object_id": 326
+  },
+  {
+    "door_id": 499,
+    "object_type": "rooms",
+    "object_id": 319
+  },
+  {
+    "door_id": 499,
+    "object_type": "rooms",
+    "object_id": 324
+  },
+  {
+    "door_id": 500,
+    "object_type": "rooms",
+    "object_id": 320
+  },
+  {
+    "door_id": 500,
+    "object_type": "rooms",
+    "object_id": 324
+  },
+  {
+    "door_id": 501,
+    "object_type": "rooms",
+    "object_id": 321
+  },
+  {
+    "door_id": 501,
+    "object_type": "rooms",
+    "object_id": 324
+  },
+  {
+    "door_id": 502,
+    "object_type": "rooms",
+    "object_id": 322
+  },
+  {
+    "door_id": 502,
+    "object_type": "rooms",
+    "object_id": 324
+  },
+  {
+    "door_id": 503,
+    "object_type": "rooms",
+    "object_id": 323
+  },
+  {
+    "door_id": 503,
+    "object_type": "rooms",
+    "object_id": 324
+  },
+  {
+    "door_id": 504,
+    "object_type": "rooms",
+    "object_id": 324
+  },
+  {
+    "door_id": 504,
+    "object_type": "rooms",
+    "object_id": 325
+  },
+  {
+    "door_id": 505,
+    "object_type": "rooms",
+    "object_id": 326
+  },
+  {
+    "door_id": 505,
+    "object_type": "rooms",
+    "object_id": 327
+  },
+  {
+    "door_id": 511,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 511,
+    "object_type": "stairs",
+    "object_id": 5
+  },
+  {
+    "door_id": 512,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 512,
+    "object_type": "rooms",
+    "object_id": 75
+  },
+  {
+    "door_id": 513,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 513,
+    "object_type": "rooms",
+    "object_id": 61
+  },
+  {
+    "door_id": 514,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 514,
+    "object_type": "rooms",
+    "object_id": 74
+  },
+  {
+    "door_id": 515,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 515,
+    "object_type": "rooms",
+    "object_id": 62
+  },
+  {
+    "door_id": 516,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 516,
+    "object_type": "rooms",
+    "object_id": 73
+  },
+  {
+    "door_id": 517,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 517,
+    "object_type": "rooms",
+    "object_id": 63
+  },
+  {
+    "door_id": 518,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 518,
+    "object_type": "rooms",
+    "object_id": 72
+  },
+  {
+    "door_id": 519,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 519,
+    "object_type": "rooms",
+    "object_id": 64
+  },
+  {
+    "door_id": 520,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 520,
+    "object_type": "rooms",
+    "object_id": 71
+  },
+  {
+    "door_id": 521,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 521,
+    "object_type": "rooms",
+    "object_id": 65
+  },
+  {
+    "door_id": 522,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 522,
+    "object_type": "stairs",
+    "object_id": 11
+  },
+  {
+    "door_id": 523,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 523,
+    "object_type": "rooms",
+    "object_id": 66
+  },
+  {
+    "door_id": 524,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 524,
+    "object_type": "rooms",
+    "object_id": 68
+  },
+  {
+    "door_id": 525,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 525,
+    "object_type": "rooms",
+    "object_id": 67
+  },
+  {
+    "door_id": 526,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 526,
+    "object_type": "rooms",
+    "object_id": 70
+  },
+  {
+    "door_id": 527,
+    "object_type": "rooms",
+    "object_id": 68
+  },
+  {
+    "door_id": 527,
+    "object_type": "rooms",
+    "object_id": 69
+  },
+  {
+    "door_id": 528,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 528,
+    "object_type": "rooms",
+    "object_id": 76
+  },
+  {
+    "door_id": 529,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 529,
+    "object_type": "rooms",
+    "object_id": 76
+  },
+  {
+    "door_id": 530,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 530,
+    "object_type": "rooms",
+    "object_id": 116
+  },
+  {
+    "door_id": 531,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 531,
+    "object_type": "rooms",
+    "object_id": 116
+  },
+  {
+    "door_id": 532,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 532,
+    "object_type": "rooms",
+    "object_id": 117
+  },
+  {
+    "door_id": 533,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 533,
+    "object_type": "rooms",
+    "object_id": 118
+  },
+  {
+    "door_id": 534,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 534,
+    "object_type": "rooms",
+    "object_id": 119
+  },
+  {
+    "door_id": 535,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 535,
+    "object_type": "rooms",
+    "object_id": 119
+  },
+  {
+    "door_id": 536,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 536,
+    "object_type": "rooms",
+    "object_id": 120
+  },
+  {
+    "door_id": 537,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 537,
+    "object_type": "rooms",
+    "object_id": 121
+  },
+  {
+    "door_id": 538,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 538,
+    "object_type": "rooms",
+    "object_id": 121
+  },
+  {
+    "door_id": 539,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 539,
+    "object_type": "rooms",
+    "object_id": 122
+  },
+  {
+    "door_id": 540,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 540,
+    "object_type": "rooms",
+    "object_id": 123
+  },
+  {
+    "door_id": 541,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 541,
+    "object_type": "rooms",
+    "object_id": 124
+  },
+  {
+    "door_id": 542,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 542,
+    "object_type": "rooms",
+    "object_id": 125
+  },
+  {
+    "door_id": 543,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 543,
+    "object_type": "rooms",
+    "object_id": 126
+  },
+  {
+    "door_id": 544,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 544,
+    "object_type": "stairs",
+    "object_id": 12
+  },
+  {
+    "door_id": 545,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 545,
+    "object_type": "rooms",
+    "object_id": 127
+  },
+  {
+    "door_id": 546,
+    "object_type": "rooms",
+    "object_id": 127
+  },
+  {
+    "door_id": 546,
+    "object_type": "rooms",
+    "object_id": 128
+  },
+  {
+    "door_id": 547,
+    "object_type": "rooms",
+    "object_id": 129
+  },
+  {
+    "door_id": 547,
+    "object_type": "rooms",
+    "object_id": 652
+  },
+  {
+    "door_id": 548,
+    "object_type": "rooms",
+    "object_id": 130
+  },
+  {
+    "door_id": 548,
+    "object_type": "rooms",
+    "object_id": 652
+  },
+  {
+    "door_id": 549,
+    "object_type": "rooms",
+    "object_id": 127
+  },
+  {
+    "door_id": 549,
+    "object_type": "rooms",
+    "object_id": 652
+  },
+  {
+    "door_id": 550,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 550,
+    "object_type": "rooms",
+    "object_id": 652
+  },
+  {
+    "door_id": 551,
+    "object_type": "rooms",
+    "object_id": 131
+  },
+  {
+    "door_id": 551,
+    "object_type": "rooms",
+    "object_id": 652
+  },
+  {
+    "door_id": 552,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 552,
+    "object_type": "rooms",
+    "object_id": 132
+  },
+  {
+    "door_id": 553,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 553,
+    "object_type": "rooms",
+    "object_id": 133
+  },
+  {
+    "door_id": 554,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 554,
+    "object_type": "rooms",
+    "object_id": 134
+  },
+  {
+    "door_id": 555,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 555,
+    "object_type": "rooms",
+    "object_id": 135
+  },
+  {
+    "door_id": 556,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 556,
+    "object_type": "rooms",
+    "object_id": 137
+  },
+  {
+    "door_id": 557,
+    "object_type": "rooms",
+    "object_id": 136
+  },
+  {
+    "door_id": 557,
+    "object_type": "rooms",
+    "object_id": 137
+  },
+  {
+    "door_id": 558,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 558,
+    "object_type": "rooms",
+    "object_id": 138
+  },
+  {
+    "door_id": 559,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 559,
+    "object_type": "rooms",
+    "object_id": 139
+  },
+  {
+    "door_id": 560,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 560,
+    "object_type": "rooms",
+    "object_id": 140
+  },
+  {
+    "door_id": 561,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 561,
+    "object_type": "rooms",
+    "object_id": 141
+  },
+  {
+    "door_id": 562,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 562,
+    "object_type": "rooms",
+    "object_id": 213
+  },
+  {
+    "door_id": 563,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 563,
+    "object_type": "rooms",
+    "object_id": 212
+  },
+  {
+    "door_id": 564,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 564,
+    "object_type": "rooms",
+    "object_id": 142
+  },
+  {
+    "door_id": 565,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 565,
+    "object_type": "stairs",
+    "object_id": 13
+  },
+  {
+    "door_id": 566,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 566,
+    "object_type": "rooms",
+    "object_id": 143
+  },
+  {
+    "door_id": 567,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 567,
+    "object_type": "rooms",
+    "object_id": 144
+  },
+  {
+    "door_id": 568,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 568,
+    "object_type": "rooms",
+    "object_id": 162
+  },
+  {
+    "door_id": 569,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 569,
+    "object_type": "rooms",
+    "object_id": 161
+  },
+  {
+    "door_id": 570,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 570,
+    "object_type": "rooms",
+    "object_id": 160
+  },
+  {
+    "door_id": 571,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 571,
+    "object_type": "rooms",
+    "object_id": 145
+  },
+  {
+    "door_id": 572,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 572,
+    "object_type": "rooms",
+    "object_id": 159
+  },
+  {
+    "door_id": 573,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 573,
+    "object_type": "rooms",
+    "object_id": 145
+  },
+  {
+    "door_id": 574,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 574,
+    "object_type": "rooms",
+    "object_id": 146
+  },
+  {
+    "door_id": 575,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 575,
+    "object_type": "rooms",
+    "object_id": 158
+  },
+  {
+    "door_id": 576,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 576,
+    "object_type": "rooms",
+    "object_id": 157
+  },
+  {
+    "door_id": 577,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 577,
+    "object_type": "rooms",
+    "object_id": 156
+  },
+  {
+    "door_id": 578,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 578,
+    "object_type": "rooms",
+    "object_id": 147
+  },
+  {
+    "door_id": 579,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 579,
+    "object_type": "rooms",
+    "object_id": 155
+  },
+  {
+    "door_id": 580,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 580,
+    "object_type": "rooms",
+    "object_id": 153
+  },
+  {
+    "door_id": 581,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 581,
+    "object_type": "rooms",
+    "object_id": 154
+  },
+  {
+    "door_id": 582,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 582,
+    "object_type": "rooms",
+    "object_id": 148
+  },
+  {
+    "door_id": 583,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 583,
+    "object_type": "rooms",
+    "object_id": 149
+  },
+  {
+    "door_id": 584,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 584,
+    "object_type": "stairs",
+    "object_id": 14
+  },
+  {
+    "door_id": 585,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 585,
+    "object_type": "rooms",
+    "object_id": 150
+  },
+  {
+    "door_id": 586,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 586,
+    "object_type": "rooms",
+    "object_id": 152
+  },
+  {
+    "door_id": 587,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 587,
+    "object_type": "rooms",
+    "object_id": 151
+  },
+  {
+    "door_id": 588,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 588,
+    "object_type": "rooms",
+    "object_id": 163
+  },
+  {
+    "door_id": 589,
+    "object_type": "rooms",
+    "object_id": 150
+  },
+  {
+    "door_id": 589,
+    "object_type": "rooms",
+    "object_id": 163
+  },
+  {
+    "door_id": 590,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 590,
+    "object_type": "rooms",
+    "object_id": 77
+  },
+  {
+    "door_id": 591,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 591,
+    "object_type": "rooms",
+    "object_id": 78
+  },
+  {
+    "door_id": 592,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 592,
+    "object_type": "rooms",
+    "object_id": 80
+  },
+  {
+    "door_id": 593,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 593,
+    "object_type": "rooms",
+    "object_id": 79
+  },
+  {
+    "door_id": 594,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 594,
+    "object_type": "rooms",
+    "object_id": 81
+  },
+  {
+    "door_id": 595,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 595,
+    "object_type": "rooms",
+    "object_id": 82
+  },
+  {
+    "door_id": 596,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 596,
+    "object_type": "rooms",
+    "object_id": 59
+  },
+  {
+    "door_id": 597,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 597,
+    "object_type": "rooms",
+    "object_id": 60
+  },
+  {
+    "door_id": 598,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 598,
+    "object_type": "rooms",
+    "object_id": 83
+  },
+  {
+    "door_id": 599,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 599,
+    "object_type": "rooms",
+    "object_id": 84
+  },
+  {
+    "door_id": 600,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 600,
+    "object_type": "rooms",
+    "object_id": 85
+  },
+  {
+    "door_id": 601,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 601,
+    "object_type": "rooms",
+    "object_id": 86
+  },
+  {
+    "door_id": 602,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 602,
+    "object_type": "rooms",
+    "object_id": 87
+  },
+  {
+    "door_id": 603,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 603,
+    "object_type": "rooms",
+    "object_id": 88
+  },
+  {
+    "door_id": 604,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 604,
+    "object_type": "rooms",
+    "object_id": 89
+  },
+  {
+    "door_id": 605,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 605,
+    "object_type": "rooms",
+    "object_id": 115
+  },
+  {
+    "door_id": 606,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 606,
+    "object_type": "rooms",
+    "object_id": 90
+  },
+  {
+    "door_id": 607,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 607,
+    "object_type": "rooms",
+    "object_id": 91
+  },
+  {
+    "door_id": 608,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 608,
+    "object_type": "rooms",
+    "object_id": 93
+  },
+  {
+    "door_id": 609,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 609,
+    "object_type": "rooms",
+    "object_id": 92
+  },
+  {
+    "door_id": 610,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 610,
+    "object_type": "rooms",
+    "object_id": 94
+  },
+  {
+    "door_id": 611,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 611,
+    "object_type": "rooms",
+    "object_id": 94
+  },
+  {
+    "door_id": 612,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 612,
+    "object_type": "stairs",
+    "object_id": 6
+  },
+  {
+    "door_id": 613,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 613,
+    "object_type": "rooms",
+    "object_id": 95
+  },
+  {
+    "door_id": 614,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 614,
+    "object_type": "rooms",
+    "object_id": 96
+  },
+  {
+    "door_id": 615,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 615,
+    "object_type": "rooms",
+    "object_id": 114
+  },
+  {
+    "door_id": 616,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 616,
+    "object_type": "rooms",
+    "object_id": 113
+  },
+  {
+    "door_id": 617,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 617,
+    "object_type": "rooms",
+    "object_id": 97
+  },
+  {
+    "door_id": 618,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 618,
+    "object_type": "rooms",
+    "object_id": 98
+  },
+  {
+    "door_id": 619,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 619,
+    "object_type": "rooms",
+    "object_id": 112
+  },
+  {
+    "door_id": 620,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 620,
+    "object_type": "rooms",
+    "object_id": 111
+  },
+  {
+    "door_id": 621,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 621,
+    "object_type": "rooms",
+    "object_id": 99
+  },
+  {
+    "door_id": 622,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 622,
+    "object_type": "rooms",
+    "object_id": 100
+  },
+  {
+    "door_id": 623,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 623,
+    "object_type": "rooms",
+    "object_id": 110
+  },
+  {
+    "door_id": 624,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 624,
+    "object_type": "rooms",
+    "object_id": 109
+  },
+  {
+    "door_id": 625,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 625,
+    "object_type": "rooms",
+    "object_id": 108
+  },
+  {
+    "door_id": 626,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 626,
+    "object_type": "stairs",
+    "object_id": 7
+  },
+  {
+    "door_id": 627,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 627,
+    "object_type": "rooms",
+    "object_id": 107
+  },
+  {
+    "door_id": 628,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 628,
+    "object_type": "rooms",
+    "object_id": 106
+  },
+  {
+    "door_id": 629,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 629,
+    "object_type": "rooms",
+    "object_id": 102
+  },
+  {
+    "door_id": 630,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 630,
+    "object_type": "rooms",
+    "object_id": 101
+  },
+  {
+    "door_id": 631,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 631,
+    "object_type": "rooms",
+    "object_id": 105
+  },
+  {
+    "door_id": 632,
+    "object_type": "rooms",
+    "object_id": 102
+  },
+  {
+    "door_id": 632,
+    "object_type": "rooms",
+    "object_id": 103
+  },
+  {
+    "door_id": 633,
+    "object_type": "rooms",
+    "object_id": 102
+  },
+  {
+    "door_id": 633,
+    "object_type": "rooms",
+    "object_id": 104
+  },
+  {
+    "door_id": 634,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 634,
+    "object_type": "rooms",
+    "object_id": 164
+  },
+  {
+    "door_id": 635,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 635,
+    "object_type": "rooms",
+    "object_id": 165
+  },
+  {
+    "door_id": 636,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 636,
+    "object_type": "rooms",
+    "object_id": 166
+  },
+  {
+    "door_id": 637,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 637,
+    "object_type": "stairs",
+    "object_id": 9
+  },
+  {
+    "door_id": 638,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 638,
+    "object_type": "rooms",
+    "object_id": 167
+  },
+  {
+    "door_id": 639,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 639,
+    "object_type": "rooms",
+    "object_id": 211
+  },
+  {
+    "door_id": 640,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 640,
+    "object_type": "rooms",
+    "object_id": 185
+  },
+  {
+    "door_id": 641,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 641,
+    "object_type": "rooms",
+    "object_id": 168
+  },
+  {
+    "door_id": 642,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 642,
+    "object_type": "rooms",
+    "object_id": 169
+  },
+  {
+    "door_id": 643,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 643,
+    "object_type": "rooms",
+    "object_id": 184
+  },
+  {
+    "door_id": 644,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 644,
+    "object_type": "rooms",
+    "object_id": 183
+  },
+  {
+    "door_id": 645,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 645,
+    "object_type": "rooms",
+    "object_id": 182
+  },
+  {
+    "door_id": 646,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 646,
+    "object_type": "rooms",
+    "object_id": 170
+  },
+  {
+    "door_id": 647,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 647,
+    "object_type": "rooms",
+    "object_id": 170
+  },
+  {
+    "door_id": 648,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 648,
+    "object_type": "rooms",
+    "object_id": 181
+  },
+  {
+    "door_id": 649,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 649,
+    "object_type": "rooms",
+    "object_id": 171
+  },
+  {
+    "door_id": 650,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 650,
+    "object_type": "rooms",
+    "object_id": 180
+  },
+  {
+    "door_id": 651,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 651,
+    "object_type": "rooms",
+    "object_id": 179
+  },
+  {
+    "door_id": 652,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 652,
+    "object_type": "rooms",
+    "object_id": 172
+  },
+  {
+    "door_id": 653,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 653,
+    "object_type": "rooms",
+    "object_id": 173
+  },
+  {
+    "door_id": 654,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 654,
+    "object_type": "rooms",
+    "object_id": 178
+  },
+  {
+    "door_id": 655,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 655,
+    "object_type": "stairs",
+    "object_id": 8
+  },
+  {
+    "door_id": 656,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 656,
+    "object_type": "rooms",
+    "object_id": 178
+  },
+  {
+    "door_id": 657,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 657,
+    "object_type": "rooms",
+    "object_id": 177
+  },
+  {
+    "door_id": 658,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 658,
+    "object_type": "rooms",
+    "object_id": 174
+  },
+  {
+    "door_id": 659,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 659,
+    "object_type": "rooms",
+    "object_id": 175
+  },
+  {
+    "door_id": 660,
+    "object_type": "rooms",
+    "object_id": 175
+  },
+  {
+    "door_id": 660,
+    "object_type": "rooms",
+    "object_id": 176
+  },
+  {
+    "door_id": 661,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 661,
+    "object_type": "rooms",
+    "object_id": 210
+  },
+  {
+    "door_id": 662,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 662,
+    "object_type": "rooms",
+    "object_id": 186
+  },
+  {
+    "door_id": 663,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 663,
+    "object_type": "rooms",
+    "object_id": 187
+  },
+  {
+    "door_id": 664,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 664,
+    "object_type": "rooms",
+    "object_id": 188
+  },
+  {
+    "door_id": 665,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 665,
+    "object_type": "rooms",
+    "object_id": 209
+  },
+  {
+    "door_id": 666,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 666,
+    "object_type": "rooms",
+    "object_id": 208
+  },
+  {
+    "door_id": 667,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 667,
+    "object_type": "rooms",
+    "object_id": 189
+  },
+  {
+    "door_id": 668,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 668,
+    "object_type": "rooms",
+    "object_id": 207
+  },
+  {
+    "door_id": 669,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 669,
+    "object_type": "rooms",
+    "object_id": 190
+  },
+  {
+    "door_id": 670,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 670,
+    "object_type": "rooms",
+    "object_id": 206
+  },
+  {
+    "door_id": 671,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 671,
+    "object_type": "rooms",
+    "object_id": 191
+  },
+  {
+    "door_id": 672,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 672,
+    "object_type": "rooms",
+    "object_id": 204
+  },
+  {
+    "door_id": 673,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 673,
+    "object_type": "rooms",
+    "object_id": 192
+  },
+  {
+    "door_id": 674,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 674,
+    "object_type": "rooms",
+    "object_id": 203
+  },
+  {
+    "door_id": 675,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 675,
+    "object_type": "rooms",
+    "object_id": 193
+  },
+  {
+    "door_id": 676,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 676,
+    "object_type": "rooms",
+    "object_id": 193
+  },
+  {
+    "door_id": 677,
+    "object_type": "rooms",
+    "object_id": 203
+  },
+  {
+    "door_id": 677,
+    "object_type": "rooms",
+    "object_id": 205
+  },
+  {
+    "door_id": 678,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 678,
+    "object_type": "rooms",
+    "object_id": 203
+  },
+  {
+    "door_id": 679,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 679,
+    "object_type": "rooms",
+    "object_id": 202
+  },
+  {
+    "door_id": 680,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 680,
+    "object_type": "rooms",
+    "object_id": 194
+  },
+  {
+    "door_id": 681,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 681,
+    "object_type": "rooms",
+    "object_id": 195
+  },
+  {
+    "door_id": 682,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 682,
+    "object_type": "rooms",
+    "object_id": 205
+  },
+  {
+    "door_id": 683,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 683,
+    "object_type": "rooms",
+    "object_id": 196
+  },
+  {
+    "door_id": 684,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 684,
+    "object_type": "rooms",
+    "object_id": 197
+  },
+  {
+    "door_id": 685,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 685,
+    "object_type": "stairs",
+    "object_id": 10
+  },
+  {
+    "door_id": 686,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 686,
+    "object_type": "rooms",
+    "object_id": 200
+  },
+  {
+    "door_id": 687,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 687,
+    "object_type": "rooms",
+    "object_id": 198
+  },
+  {
+    "door_id": 688,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 688,
+    "object_type": "rooms",
+    "object_id": 201
+  },
+  {
+    "door_id": 689,
+    "object_type": "corridors",
+    "object_id": 3
+  },
+  {
+    "door_id": 689,
+    "object_type": "rooms",
+    "object_id": 199
+  },
+  {
+    "door_id": 690,
+    "object_type": "rooms",
+    "object_id": 198
+  },
+  {
+    "door_id": 690,
+    "object_type": "rooms",
+    "object_id": 199
+  },
+  {
+    "door_id": 691,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 691,
+    "object_type": "stairs",
+    "object_id": 4
+  },
+  {
+    "door_id": 692,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 692,
+    "object_type": "rooms",
+    "object_id": 23
+  },
+  {
+    "door_id": 693,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 693,
+    "object_type": "rooms",
+    "object_id": 24
+  },
+  {
+    "door_id": 694,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 694,
+    "object_type": "rooms",
+    "object_id": 25
+  },
+  {
+    "door_id": 695,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 695,
+    "object_type": "rooms",
+    "object_id": 26
+  },
+  {
+    "door_id": 696,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 696,
+    "object_type": "rooms",
+    "object_id": 27
+  },
+  {
+    "door_id": 697,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 697,
+    "object_type": "rooms",
+    "object_id": 29
+  },
+  {
+    "door_id": 698,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 698,
+    "object_type": "rooms",
+    "object_id": 28
+  },
+  {
+    "door_id": 699,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 699,
+    "object_type": "rooms",
+    "object_id": 30
+  },
+  {
+    "door_id": 700,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 700,
+    "object_type": "rooms",
+    "object_id": 31
+  },
+  {
+    "door_id": 701,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 701,
+    "object_type": "rooms",
+    "object_id": 32
+  },
+  {
+    "door_id": 702,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 702,
+    "object_type": "rooms",
+    "object_id": 52
+  },
+  {
+    "door_id": 703,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 703,
+    "object_type": "rooms",
+    "object_id": 51
+  },
+  {
+    "door_id": 704,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 704,
+    "object_type": "rooms",
+    "object_id": 50
+  },
+  {
+    "door_id": 705,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 705,
+    "object_type": "rooms",
+    "object_id": 49
+  },
+  {
+    "door_id": 706,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 706,
+    "object_type": "rooms",
+    "object_id": 48
+  },
+  {
+    "door_id": 707,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 707,
+    "object_type": "rooms",
+    "object_id": 47
+  },
+  {
+    "door_id": 708,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 708,
+    "object_type": "rooms",
+    "object_id": 46
+  },
+  {
+    "door_id": 709,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 709,
+    "object_type": "stairs",
+    "object_id": 3
+  },
+  {
+    "door_id": 710,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 710,
+    "object_type": "rooms",
+    "object_id": 44
+  },
+  {
+    "door_id": 711,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 711,
+    "object_type": "rooms",
+    "object_id": 45
+  },
+  {
+    "door_id": 712,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 712,
+    "object_type": "rooms",
+    "object_id": 43
+  },
+  {
+    "door_id": 713,
+    "object_type": "rooms",
+    "object_id": 43
+  },
+  {
+    "door_id": 713,
+    "object_type": "rooms",
+    "object_id": 44
+  },
+  {
+    "door_id": 714,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 714,
+    "object_type": "rooms",
+    "object_id": 41
+  },
+  {
+    "door_id": 715,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 715,
+    "object_type": "rooms",
+    "object_id": 42
+  },
+  {
+    "door_id": 716,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 716,
+    "object_type": "rooms",
+    "object_id": 40
+  },
+  {
+    "door_id": 717,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 717,
+    "object_type": "rooms",
+    "object_id": 39
+  },
+  {
+    "door_id": 718,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 718,
+    "object_type": "rooms",
+    "object_id": 38
+  },
+  {
+    "door_id": 719,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 719,
+    "object_type": "rooms",
+    "object_id": 37
+  },
+  {
+    "door_id": 720,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 720,
+    "object_type": "rooms",
+    "object_id": 36
+  },
+  {
+    "door_id": 721,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 721,
+    "object_type": "rooms",
+    "object_id": 35
+  },
+  {
+    "door_id": 722,
+    "object_type": "corridors",
+    "object_id": 2
+  },
+  {
+    "door_id": 722,
+    "object_type": "rooms",
+    "object_id": 34
+  },
+  {
+    "door_id": 723,
+    "object_type": "rooms",
+    "object_id": 32
+  },
+  {
+    "door_id": 723,
+    "object_type": "rooms",
+    "object_id": 33
+  },
+  {
+    "door_id": 724,
+    "object_type": "rooms",
+    "object_id": 24
+  },
+  {
+    "door_id": 724,
+    "object_type": "rooms",
+    "object_id": 25
+  },
+  {
+    "door_id": 725,
+    "object_type": "rooms",
+    "object_id": 47
+  },
+  {
+    "door_id": 725,
+    "object_type": "rooms",
+    "object_id": 48
+  },
+  {
+    "door_id": 726,
+    "object_type": "rooms",
+    "object_id": 48
+  },
+  {
+    "door_id": 726,
+    "object_type": "rooms",
+    "object_id": 49
+  },
+  {
+    "door_id": 727,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 727,
+    "object_type": "rooms",
+    "object_id": 5
+  },
+  {
+    "door_id": 728,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 728,
+    "object_type": "stairs",
+    "object_id": 2
+  },
+  {
+    "door_id": 729,
+    "object_type": "rooms",
+    "object_id": 5
+  },
+  {
+    "door_id": 729,
+    "object_type": "rooms",
+    "object_id": 53
+  },
+  {
+    "door_id": 730,
+    "object_type": "rooms",
+    "object_id": 5
+  },
+  {
+    "door_id": 730,
+    "object_type": "rooms",
+    "object_id": 53
+  },
+  {
+    "door_id": 731,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 731,
+    "object_type": "rooms",
+    "object_id": 6
+  },
+  {
+    "door_id": 732,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 732,
+    "object_type": "rooms",
+    "object_id": 58
+  },
+  {
+    "door_id": 733,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 733,
+    "object_type": "rooms",
+    "object_id": 7
+  },
+  {
+    "door_id": 734,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 734,
+    "object_type": "rooms",
+    "object_id": 8
+  },
+  {
+    "door_id": 735,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 735,
+    "object_type": "rooms",
+    "object_id": 9
+  },
+  {
+    "door_id": 736,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 736,
+    "object_type": "rooms",
+    "object_id": 10
+  },
+  {
+    "door_id": 737,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 737,
+    "object_type": "rooms",
+    "object_id": 11
+  },
+  {
+    "door_id": 738,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 738,
+    "object_type": "rooms",
+    "object_id": 13
+  },
+  {
+    "door_id": 739,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 739,
+    "object_type": "rooms",
+    "object_id": 12
+  },
+  {
+    "door_id": 740,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 740,
+    "object_type": "rooms",
+    "object_id": 14
+  },
+  {
+    "door_id": 741,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 741,
+    "object_type": "rooms",
+    "object_id": 55
+  },
+  {
+    "door_id": 742,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 742,
+    "object_type": "rooms",
+    "object_id": 56
+  },
+  {
+    "door_id": 743,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 743,
+    "object_type": "rooms",
+    "object_id": 57
+  },
+  {
+    "door_id": 744,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 744,
+    "object_type": "rooms",
+    "object_id": 15
+  },
+  {
+    "door_id": 745,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 745,
+    "object_type": "rooms",
+    "object_id": 16
+  },
+  {
+    "door_id": 746,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 746,
+    "object_type": "stairs",
+    "object_id": 1
+  },
+  {
+    "door_id": 747,
+    "object_type": "rooms",
+    "object_id": 17
+  },
+  {
+    "door_id": 747,
+    "object_type": "stairs",
+    "object_id": 1
+  },
+  {
+    "door_id": 748,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 748,
+    "object_type": "rooms",
+    "object_id": 18
+  },
+  {
+    "door_id": 749,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 749,
+    "object_type": "rooms",
+    "object_id": 19
+  },
+  {
+    "door_id": 750,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 750,
+    "object_type": "rooms",
+    "object_id": 20
+  },
+  {
+    "door_id": 751,
+    "object_type": "rooms",
+    "object_id": 19
+  },
+  {
+    "door_id": 751,
+    "object_type": "rooms",
+    "object_id": 20
+  },
+  {
+    "door_id": 752,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 752,
+    "object_type": "rooms",
+    "object_id": 54
+  },
+  {
+    "door_id": 753,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 753,
+    "object_type": "rooms",
+    "object_id": 1
+  },
+  {
+    "door_id": 754,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 754,
+    "object_type": "rooms",
+    "object_id": 1
+  },
+  {
+    "door_id": 755,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 755,
+    "object_type": "rooms",
+    "object_id": 2
+  },
+  {
+    "door_id": 756,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 756,
+    "object_type": "rooms",
+    "object_id": 2
+  },
+  {
+    "door_id": 757,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 757,
+    "object_type": "rooms",
+    "object_id": 21
+  },
+  {
+    "door_id": 758,
+    "object_type": "corridors",
+    "object_id": 1
+  },
+  {
+    "door_id": 758,
+    "object_type": "rooms",
+    "object_id": 22
+  },
+  {
+    "door_id": 759,
+    "object_type": "rooms",
+    "object_id": 50
+  },
+  {
+    "door_id": 759,
+    "object_type": "rooms",
+    "object_id": 51
+  }
+]
