@@ -2,6 +2,7 @@ name: Build GeoJSON
 
 on:
   push:
+    branches-ignore: [geojson]
   pull_request:
   workflow_dispatch:
 
@@ -12,16 +13,73 @@ jobs:
   build:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: extractions/setup-just@v3
-      - name: Install GDAL
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install build dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends gdal-bin
+          sudo apt-get install -y --no-install-recommends gdal-bin just
       - name: Build GeoJSON and door connections
         run: just build
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
-          name: togu-geojson
-          path: build/
+          path: build/building.geojson
+          archive: false
           if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          path: build/corridors.geojson
+          archive: false
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          path: build/doors.geojson
+          archive: false
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          path: build/rooms.geojson
+          archive: false
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          path: build/stairs.geojson
+          archive: false
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          path: build/doors_connections.json
+          archive: false
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    concurrency: publish-geojson
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v8
+        with:
+          path: build
+          merge-multiple: true
+      - name: Publish browser-readable files
+        run: |
+          if [[ $(git ls-remote origin refs/heads/main | cut -f1) != "$GITHUB_SHA" ]]; then
+            echo "Skipping outdated build"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f build/*.geojson build/doors_connections.json
+          tree=$(git write-tree --prefix=build/)
+          parent=()
+          if git ls-remote --exit-code origin refs/heads/geojson; then
+            git fetch --depth=1 origin refs/heads/geojson
+            parent=(-p FETCH_HEAD)
+          fi
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "Publish data from $GITHUB_SHA")
+          git push origin "$commit:refs/heads/geojson"

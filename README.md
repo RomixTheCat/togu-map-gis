@@ -63,9 +63,20 @@
 В каталоге с `togu.gpkg` выполни `just build` или запусти `./scripts/build.sh` напрямую.
 Для сборки нужны Bash, Python 3 и `ogr2ogr` из GDAL с поддержкой SpatiaLite.
 
-GitHub Actions запускает сборку при отправке изменений, при создании и обновлении
-пул-реквеста или вручную через Run workflow. Архив с пятью слоями GeoJSON и
-`doors_connections.json` доступен в разделе Artifacts под именем `togu-geojson`.
+GitHub Actions сохраняет каждый файл отдельно без ZIP при сборке веток,
+пул-реквестов и ручных запусков. После успешной сборки текущей версии
+`main` файлы публикуются в корне ветки `geojson`. Для этого GitHub Actions
+нужно право записи в эту ветку. Сборки пул-реквестов данные сайта не меняют.
+
+В публичном репозитории сайт может загрузить любой файл по имени без токена.
+Например, так можно получить помещения из последней публикации:
+
+```js
+const base = "https://raw.githubusercontent.com/RomixTheCat/togu-map-gis/geojson/";
+const response = await fetch(base + "rooms.geojson");
+if (!response.ok) throw new Error(`HTTP ${response.status}`);
+const rooms = await response.json();
+```
 
 В каталоге `build/` появится по файлу на слой — `building.geojson`,
 `corridors.geojson`, `doors.geojson`, `rooms.geojson` и `stairs.geojson`.
