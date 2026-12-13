@@ -54,6 +54,8 @@ Three tables have additional columns.
 
 - `rooms.number` (`TEXT`) stores the full room label. Preserve Cyrillic
   suffixes such as the one in `635ца`. Use `NULL` for an unknown number.
+- `rooms.special` (`TEXT`) stores `wc_male` or `wc_female` for male or female
+  restrooms. Use `NULL` for other rooms.
 - `stairs.stair_id` (`MEDIUMINT`) links polygons for the same staircase
   across floors. Check adjacent floors before assigning an ID.
 - `doors.type` (`TEXT`) uses the QGIS value map. Choose `internal` for an
